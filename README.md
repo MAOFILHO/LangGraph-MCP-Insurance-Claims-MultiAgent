@@ -127,6 +127,8 @@ securelife_pipeline/
 ├── .env.example             # Copy to .env and fill in keys
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/         # README screenshots (committed)
 ├── data/
 │   └── SecureLife_claims.db # SQLite database (45 claims)
 └── output/                  # Generated at runtime
@@ -165,43 +167,39 @@ Requires **Python 3.11+**. Tested on 3.11 and 3.12.
 
 ## Screenshots
 
-<img width="1306" height="368" alt="Screenshot 2026-06-07 at 7 35 49 PM" src="https://github.com/user-attachments/assets/1c730ee9-7e4a-4634-82ca-88e1b4e7339b" />
+All screenshots are stored in [`docs/screenshots/`](docs/screenshots/).
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1073" height="709" alt="Screenshot 2026-06-07 at 6 58 34 PM" src="https://github.com/user-attachments/assets/2f5061fe-d15d-4b9b-a5ca-96c3abb5f5e8" />
+**Pipeline setup: guardrails, observability, MCP tools, graph compiled**
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1028" height="621" alt="Screenshot 2026-06-07 at 6 59 15 PM" src="https://github.com/user-attachments/assets/36d0ec36-c2b0-46bf-9ebd-eefc136d1aa8" />
+![Pipeline setup: guardrails, observability, MCP tools, graph compiled](docs/screenshots/01-pipeline-setup.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1003" height="729" alt="Screenshot 2026-06-07 at 7 00 27 PM" src="https://github.com/user-attachments/assets/dbf01a6d-3ef5-4dcb-96ce-075a655a46d1" />
+**Test slice of 5 claims and claim status BEFORE the run**
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1084" height="720" alt="Screenshot 2026-06-07 at 7 00 44 PM" src="https://github.com/user-attachments/assets/97f08b80-46c6-4343-80c3-20464ebe071f" />
+![Test slice of 5 claims and claim status BEFORE the run](docs/screenshots/02-test-slice-before.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1429" height="596" alt="Screenshot 2026-06-07 at 7 02 30 PM" src="https://github.com/user-attachments/assets/9d296e4c-deaf-494c-b52a-9c092de3d417" />
+**Per-claim decisions, latency and results table**
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1425" height="629" alt="Screenshot 2026-06-07 at 7 03 24 PM" src="https://github.com/user-attachments/assets/ff6443ef-40d8-4224-a5e3-7bfe8660bd49" />
+![Per-claim decisions, latency and results table](docs/screenshots/03-batch-decisions.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="1428" height="662" alt="Screenshot 2026-06-07 at 7 05 18 PM" src="https://github.com/user-attachments/assets/b01e3e1d-25e2-4b4e-958f-763d53bcb08f" />
+**Claim status AFTER the run and audit-row persistence check**
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="860" height="663" alt="Screenshot 2026-06-07 at 7 06 03 PM" src="https://github.com/user-attachments/assets/7d7e2e7b-94e5-44b9-9749-88ca7cc30964" />
+![Claim status AFTER the run and audit-row persistence check](docs/screenshots/04-after-persistence.png)
 
-<img width="100%" height="1" alt="" src="https://github.com/user-attachments/assets/f2af28ee-a373-4488-89e5-2b84d5da9620" />
-<br><br>
-<img width="853" height="665" alt="Screenshot 2026-06-07 at 7 06 35 PM" src="https://github.com/user-attachments/assets/d03ae3be-6c8e-44be-b221-56ed4d77736c" />
+**Adversarial prompt-injection test: input blocked, DB intact**
+
+![Adversarial prompt-injection test: input blocked, DB intact](docs/screenshots/05-adversarial-test.png)
+
+**LangGraph Mermaid flow diagram**
+
+![LangGraph Mermaid flow diagram](docs/screenshots/06-langgraph-pipeline.png)
+
+**Architecture diagram (5 nodes + MCP tools)**
+
+![Architecture diagram (5 nodes + MCP tools)](docs/screenshots/07-langgraph-architecture.png)
+
+**Batch results: recommendations vs category, per-claim latency**
+
+![Batch results: recommendations vs category, per-claim latency](docs/screenshots/08-batch-results-chart.png)
 
 
 
